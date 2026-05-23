@@ -163,7 +163,7 @@ export default function GradeFinalLock() {
       <div className="flex items-start justify-between mb-6">
         <div>
           <h1 className="text-xl font-bold text-gray-900">최종 등급 확정 및 잠금</h1>
-          <p className="text-xs text-gray-400 mt-1">평가 등급을 최종 확정하고 수정을 잠금합니다 (eval-18)</p>
+          <p className="text-xs text-gray-400 mt-1">평가 등급을 최종 확정하고 수정을 잠금합니다</p>
         </div>
         <div className="flex gap-2">
           <div className="border border-gray-200 rounded-lg px-3 py-2 text-sm bg-gray-50 text-gray-700">
@@ -320,7 +320,7 @@ export default function GradeFinalLock() {
         ) : (
           <>
             <p className="px-5 pt-3 text-[11px] text-gray-500">
-              각 사원을 확인(체크)하면 미제출 상태로 잠글 수 있습니다. 잠금 이후에도 미산정 상태는 기록에 남습니다.
+              각 사원을 확인(체크)하면 미제출이 용인되어 시즌확정이 가능합니다.
             </p>
             <div className="pt-2">
               <table className="w-full text-[12px] table-fixed">
