@@ -30,10 +30,5 @@ dist-ssr
 *.sw?
 *.md
 
-# 작업 중
-src/pages/report/
-src/api/report.ts
-src/contexts/AiReport*
-
 # MCP 설정 (개인 환경)
 .mcp.json
